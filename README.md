@@ -1,6 +1,9 @@
 ﻿
 # Akira Tools
 
+> [!WARNING]
+> **Abandoned.** This package is no longer maintained, and the repository is archived. 1.12.0 contains an unfinished refactor; pin 1.11.0 if you still use it. Issues and pull requests will not be answered.
+
 A Unity package designed to streamline your development workflow with package management, folder organization, and powerful utilities.
 
 ![Unity Version](https://img.shields.io/badge/Unity-6000.0%2B-blue)
