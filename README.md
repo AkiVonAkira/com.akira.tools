@@ -7,7 +7,7 @@
 A Unity package designed to streamline your development workflow with package management, folder organization, and powerful utilities.
 
 ![Unity Version](https://img.shields.io/badge/Unity-6000.0%2B-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-GPLNC--1.0-green)
 [![openupm](https://img.shields.io/npm/v/com.akira.tools?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/com.akira.tools/) [![openupm](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=downloads&query=%24.downloads&suffix=%2Fmonth&url=https%3A%2F%2Fpackage.openupm.com%2Fdownloads%2Fpoint%2Flast-month%2Fcom.akira.tools)](https://openupm.com/packages/com.akira.tools/)
 
 
@@ -142,7 +142,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under [GPLNC-1.0](LICENSE.md).
 
 1. Open the Tools Hub
 2. Navigate to the **Folder Templates** tab
@@ -440,7 +440,7 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under [GPLNC-1.0](LICENSE.md).
 
 ---
 
